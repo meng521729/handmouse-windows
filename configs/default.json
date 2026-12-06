@@ -1,0 +1,47 @@
+{
+  "camera": {
+    "index": 0,
+    "width": 640,
+    "height": 480,
+    "fps": 30,
+    "backend": "auto",
+    "mirror": true
+  },
+  "pointer": {
+    "smoothing_ms": 110,
+    "hover_dwell_ms": 600,
+    "hover_radius_px": 18,
+    "hover_lock_ms": 1000
+  },
+  "geometry": {
+    "min_palm_scale_px": 12,
+    "finger_angle_deg": 155,
+    "finger_span_scales": 0.65,
+    "thumb_angle_deg": 145,
+    "v_gap_scales": 0.42,
+    "palm_gap_scales": 0.25,
+    "pinch_close": 0.25,
+    "pinch_open": 0.42,
+    "pinch_ambiguity": 0.08,
+    "hand_max_jump_scales": 2.0,
+    "hand_min_scale_ratio": 0.55,
+    "hand_max_scale_ratio": 1.8,
+    "hand_identity_margin_scales": 0.35,
+    "palm_max_speed_scales_s": 1.5,
+    "scroll_step_scales": 0.25,
+    "scroll_dead_zone_scales": 0.03,
+    "scroll_axis_ratio": 1.5,
+    "scroll_max_steps": 3
+  },
+  "timing": {
+    "close_ms": 35,
+    "open_ms": 35,
+    "rearm_ms": 150,
+    "max_frame_gap_ms": 110,
+    "loss_grace_ms": 180,
+    "v_enter_ms": 180,
+    "v_exit_ms": 100,
+    "palm_dwell_ms": 650,
+    "scroll_idle_ms": 150
+  }
+}

@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+/runs/
+/models/*.task
+/models/*.part
+/configs/calibration.local.json
+.env
+.env.*
+AGENTS.md
+/handoff/
+/实验报告素材/
+/实验手册.md
+/.agents/
+/.codex/

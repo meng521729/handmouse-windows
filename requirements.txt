@@ -1,0 +1,5 @@
+# Windows x64, CPython 3.14
+mediapipe==0.10.35
+opencv-contrib-python==4.13.0.92
+numpy==2.4.4
+Pillow==13.0.0
